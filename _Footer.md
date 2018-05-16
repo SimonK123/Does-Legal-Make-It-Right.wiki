@@ -1,3 +1,1 @@
-
-***
-We, as people, are not to be held responsible for anything viewed within this repository.
+We are not to be held responsible for any physical, mental, spiritual, or technological injuries as a result of any links, words, or images held within this repository.
